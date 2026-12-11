@@ -9158,6 +9158,7 @@ config.libs = [
             Object(Matching, "fn_8021C7EC.c"),
             Object(Matching, "fn_8021C9B0.c"),
             Object(Matching, "fn_8021CB74.c"),
+            Object(Matching, "fn_8021D2C4.c"),
             Object(Matching, "fn_8021D3F8.c"),
             Object(Matching, "fn_8021D454.c"),
             Object(Matching, "fn_8021D578.c"),

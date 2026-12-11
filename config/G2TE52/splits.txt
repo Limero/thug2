@@ -26907,6 +26907,9 @@ fn_8021CB74.c:
 fn_8021CD38.c:
 	.text       start:0x8021CD38 end:0x8021CDA0
 
+fn_8021D2C4.c:
+	.text       start:0x8021D2C4 end:0x8021D358
+
 fn_8021D358.c:
 	.text       start:0x8021D358 end:0x8021D3F8
 
